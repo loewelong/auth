@@ -1,0 +1,6 @@
+{
+  "user": "<YOUR_USER>",
+  "password": "<YOUR_PASSWORD>",
+  "interval": 30,
+  "timeout": 10
+}
